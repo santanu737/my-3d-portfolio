@@ -43,16 +43,18 @@ export function Contact() {
               LinkedIn
             </a>
           </li>
-          <li>
-            <a
-              href={contact.socials.twitter}
-              className="contact__social-link"
-              aria-label="Visit Santanu's X / Twitter profile (opens in new tab)"
-              {...extProps(contact.socials.twitter)}
-            >
-              X / Twitter
-            </a>
-          </li>
+          {contact.socials.twitter && (
+            <li>
+              <a
+                href={contact.socials.twitter}
+                className="contact__social-link"
+                aria-label="Visit Santanu's X / Twitter profile (opens in new tab)"
+                {...extProps(contact.socials.twitter)}
+              >
+                X / Twitter
+              </a>
+            </li>
+          )}
           <li>
             <a
               href={`mailto:${contact.email}`}

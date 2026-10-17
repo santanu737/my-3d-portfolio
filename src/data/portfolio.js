@@ -5,6 +5,7 @@ export const personalInfo = {
   tagline: "Building intelligent systems and learning in public.",
   heroCTA: "View Projects",
   heroSecondary: "Get in Touch",
+  footerNote: "© 2026 Santanu Mondal · AI/ML student building thoughtful digital experiences.",
   location: "Kolkata, West Bengal, India",
   email: "santanu7299@gmail.com",
   about: "Passionate B.Tech student with a strong interest in Artificial Intelligence, Machine Learning, and emerging technologies. Enjoys exploring how technology can solve real-world problems — from weather prediction models to data analysis and intelligent systems.\n\nCurrently building machine learning projects and strengthening skills in data structures, algorithms, and problem-solving. Goal-driven learner open to internships, collaborations, and learning opportunities.",
@@ -135,7 +136,7 @@ export const contact = {
   socials: {
     github: "https://github.com/santanu737",
     linkedin: "https://linkedin.com/in/santanu-mondal-823401353",
-    twitter: null,
+    twitter: "https://x.com/santanu_70",
   },
 }
 

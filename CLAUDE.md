@@ -213,7 +213,7 @@ one prompt.
 - [ ] **Task 1.2 — Fix blank footer note.** Add `footerNote` to
   `personalInfo` in `portfolio.js` (e.g. a short line + current year).
   Confirm Footer.jsx renders it.
-- [ ] **Task 1.3 — Hide the Twitter/X link when no URL exists.** Make
+- [x] **Task 1.3 — Hide the Twitter/X link when no URL exists.** Make
   Contact.jsx conditionally render the X/Twitter list item only when
   `contact.socials.twitter` is non-null. Do not add a fake URL.
 - [ ] **Task 1.4 — Fix empty experience location rendering.** Either add a
