@@ -221,7 +221,7 @@ one prompt.
   "Remote", "Kolkata, India", "Adamas University") or make Timeline.jsx
   conditionally render the location element only when present. Prefer
   adding real location data since it's genuinely useful context.
-- [ ] **Task 1.5 — Fix duplicate/inaccurate SEO meta description.**
+- [x] **Task 1.5 — Fix duplicate/inaccurate SEO meta description.**
   `index.html` has two `<meta name="description">` tags. Remove the
   duplicate/stale one. Keep one accurate description focused on your
   actual AI/ML/CSE-student positioning, not "Full-Stack Developer & 3D
