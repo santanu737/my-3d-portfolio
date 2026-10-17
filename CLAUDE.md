@@ -273,9 +273,8 @@ one prompt.
 - [x] **Task 3.3 — Add a clearer career-goal statement.** Updated the hero
   tagline to: "Aspiring machine learning engineer focused on practical,
   real-world solutions."
-- [ ] **Task 3.4 — Profile photo (optional, your call).** Only if you want
-  one — add a professional photo to the About section. Skip if you'd
-  rather keep it text/abstract-only.
+- [x] **Task 3.4 — Profile photo (optional, your call).** Added the
+  user-provided profile photo to the responsive About section.
 
 ### Priority 4 — Publishing polish
 

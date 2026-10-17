@@ -7,6 +7,8 @@ export const personalInfo = {
   heroSecondary: "Get in Touch",
   resumeLabel: "Download Resume",
   resumePath: "/resume.pdf",
+  profilePhotoPath: "/profile.png",
+  profilePhotoAlt: "Santanu Mondal",
   footerNote: "© 2026 Santanu Mondal · AI/ML student building thoughtful digital experiences.",
   location: "Kolkata, West Bengal, India",
   email: "santanu7299@gmail.com",

@@ -42,6 +42,7 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 33 — Add richer motion to project visual headers
 - [x] Step 34 — Add the public LeetCode profile to Contact
 - [x] Step 35 — Clarify the machine learning career goal
+- [x] Step 36 — Add the professional profile photo
 
 ## Step 34 — Public coding profile
 
@@ -56,6 +57,14 @@ Completed:
 
 - Updated the hero tagline to clearly state the user's machine learning
   engineering career direction.
+
+## Step 36 — Professional profile photo
+
+Completed:
+
+- Added the user-provided `public/profile.png` to the About section.
+- Added responsive layout, accessible alt text, and a subtle portfolio-styled
+  frame around the image.
 
 ## Step 0 — Audit and set rules
 

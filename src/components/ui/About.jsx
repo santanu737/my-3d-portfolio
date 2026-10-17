@@ -10,6 +10,13 @@ export function About() {
       <SectionWatermark icon="↗" label="ABOUT" color="#22d3ee" />
       <h2 className="section-title">About</h2>
       <div className="about__grid">
+        <div className="about__portrait">
+          <img
+            src={personalInfo.profilePhotoPath}
+            alt={personalInfo.profilePhotoAlt}
+            className="about__portrait-image"
+          />
+        </div>
         <div
           className={`about__text ${isVisible ? 'about__text--visible' : ''}`}
           ref={ref}
