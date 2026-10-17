@@ -205,7 +205,7 @@ one prompt.
 
 ### Priority 1 — Fix broken/missing content (do these first, in order)
 
-- [ ] **Task 1.1 — Fix blank hero text/buttons.** Add `heroSubtitle`,
+- [x] **Task 1.1 — Fix blank hero text/buttons.** Add `heroSubtitle`,
   `tagline`, `heroCTA`, `heroSecondary` to `personalInfo` in
   `portfolio.js`. Content should reflect an AI/ML-focused positioning
   (e.g. tagline: "AI & ML Student / Builder", heroCTA: "View Projects",

@@ -1,6 +1,10 @@
 export const personalInfo = {
   name: "Santanu Mondal",
   role: "CSE Undergrad (AI & ML) · Machine Learning & Deep Learning Explorer",
+  heroSubtitle: "CSE Undergraduate · AI & Machine Learning",
+  tagline: "Building intelligent systems and learning in public.",
+  heroCTA: "View Projects",
+  heroSecondary: "Get in Touch",
   location: "Kolkata, West Bengal, India",
   email: "santanu7299@gmail.com",
   about: "Passionate B.Tech student with a strong interest in Artificial Intelligence, Machine Learning, and emerging technologies. Enjoys exploring how technology can solve real-world problems — from weather prediction models to data analysis and intelligent systems.\n\nCurrently building machine learning projects and strengthening skills in data structures, algorithms, and problem-solving. Goal-driven learner open to internships, collaborations, and learning opportunities.",
