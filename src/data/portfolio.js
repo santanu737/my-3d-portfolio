@@ -10,11 +10,11 @@ export const personalInfo = {
 }
 
 export const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "#about", description: "Who I am and what I'm building" },
+  { label: "Skills", href: "#skills", description: "Languages, tools, and technologies I work with" },
+  { label: "Projects", href: "#projects", description: "Things I've built and shipped" },
+  { label: "Experience", href: "#experience", description: "Where I've worked and studied" },
+  { label: "Contact", href: "#contact", description: "Let's get in touch" },
 ]
 
 export const skills = [

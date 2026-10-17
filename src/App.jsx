@@ -4,6 +4,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Nav } from './components/ui/Nav'
 import { Hero } from './components/ui/Hero'
+import { SectionAccordion } from './components/ui/SectionAccordion'
 import { About } from './components/ui/About'
 import { Skills } from './components/ui/Skills'
 import { Projects } from './components/ui/Projects'
@@ -60,6 +61,7 @@ function App() {
       <section id="hero" className="hero" aria-label="Introduction">
         <div className="hero__inner">
           <Hero />
+          <SectionAccordion />
         </div>
         <div className="hero__scroll-cue" aria-hidden="true">
           <span className="hero__scroll-line" />

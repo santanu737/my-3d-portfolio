@@ -1,11 +1,13 @@
 import { useScrollReveal } from '../../hooks/useScrollReveal'
 import { personalInfo } from '../../data/portfolio'
+import { SectionWatermark } from './SectionWatermark'
 
 export function About() {
   const [ref, isVisible] = useScrollReveal({ duration: 1.0, y: 50 })
 
   return (
     <section id="about" className="about" aria-label="About me">
+      <SectionWatermark icon="↗" label="ABOUT" color="#22d3ee" />
       <h2 className="section-title">About</h2>
       <div className="about__grid">
         <div

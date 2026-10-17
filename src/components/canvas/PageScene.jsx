@@ -72,6 +72,8 @@ export function PageScene({ activeSection, scrollProgress }) {
       ) : (
         <Canvas
           camera={{ position: [0, 0, 10], fov: 45 }}
+          eventSource={document.getElementById('root')}
+          eventPrefix="client"
           gl={{
             antialias: !isMobile,
             alpha: true,

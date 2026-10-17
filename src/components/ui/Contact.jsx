@@ -1,5 +1,6 @@
 import { useScrollReveal } from '../../hooks/useScrollReveal'
 import { contact } from '../../data/portfolio'
+import { SectionWatermark } from './SectionWatermark'
 
 export function Contact() {
   const [ref] = useScrollReveal({ duration: 1.0, y: 50 })
@@ -13,6 +14,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="contact" aria-label="Contact information">
+      <SectionWatermark icon="@" label="CONTACT" color="#2dd4bf" />
       <h2 className="section-title">Contact</h2>
       <div className="contact__inner" ref={ref}>
         <div className="contact__text">

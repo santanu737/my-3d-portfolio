@@ -1,31 +1,26 @@
 import { useEffect, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
-import { ContactShadows, Environment } from '@react-three/drei'
+import { ContactShadows } from '@react-three/drei'
 import { useControls } from 'leva'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import * as THREE from 'three'
-import { Hero } from './Hero'
 import { CameraRig } from './CameraRig'
 import { SECTION_CONFIGS } from './sceneConfig'
 import { ParticleField } from './ParticleField'
-import { SecondaryRing } from './SecondaryRing'
-import { WorldContent } from './WorldContent'
 import { BackgroundShader } from './BackgroundShader'
 
 const lerp = (a, b, t) => a + (b - a) * t
 const SECTION_ORDER = ['hero', 'about', 'skills', 'projects', 'experience', 'contact']
 
 function SceneLighting() {
-  const { keyIntensity, rimIntensity, environmentIntensity } = useControls('Scene Lighting', {
+  const { keyIntensity, rimIntensity } = useControls('Scene Lighting', {
     keyIntensity: { value: 1.1, min: 0, max: 3, step: 0.05 },
     rimIntensity: { value: 0.8, min: 0, max: 2, step: 0.05 },
-    environmentIntensity: { value: 0.35, min: 0, max: 2, step: 0.05 },
   })
 
   return (
     <>
-      <Environment preset="city" environmentIntensity={environmentIntensity} />
       <ambientLight intensity={0.35} />
       <directionalLight
         castShadow
@@ -67,8 +62,6 @@ function SceneLighting() {
 // Renders all 3D objects with smooth transitions
 // ============================================================
 export function SceneController({ activeSection, scrollProgress, isMobile, quality, fogRef }) {
-  const haloRef = useRef()
-  const ringRef = useRef()
   const { scene } = useThree()
 
   // Smoothed values to avoid hard jumps
@@ -182,23 +175,6 @@ export function SceneController({ activeSection, scrollProgress, isMobile, quali
       smooth
     )
 
-    // Halo follows object
-    if (haloRef.current) {
-      haloRef.current.position.copy(stateRef.current.objectPos)
-      haloRef.current.position.z -= 1
-      const haloSize = lerp(current.haloSize, next.haloSize, blend)
-      haloRef.current.scale.setScalar(haloSize / 3.2) // base size 3.2
-      // Tint halo with accent
-    }
-
-    // Ring follows object
-    if (ringRef.current) {
-      ringRef.current.position.copy(stateRef.current.objectPos)
-      ringRef.current.position.z -= 1.5
-      const ringRadius = lerp(current.ringRadius, next.ringRadius, blend)
-      ringRef.current.scale.setScalar(ringRadius / 2.6)
-    }
-
     // Fog — update via fogRef (never mutate the hook-returned scene)
     if (fogRef.current) {
       const currentFog = current.fog
@@ -220,52 +196,9 @@ export function SceneController({ activeSection, scrollProgress, isMobile, quali
       <BackgroundShader scrollProgress={scrollProgress} />
       <SceneLighting />
 
-      {/* Halo (soft glow) */}
-      <mesh ref={haloRef} position={[5.5, 0, -1]}>
-        <sphereGeometry args={[3.4, 24, 24]} />
-        <meshBasicMaterial
-          color="#00d9ff"
-          transparent
-          opacity={0.08}
-          depthWrite={false}
-          blending={THREE.AdditiveBlending}
-        />
-      </mesh>
-
-      {/* Central ring */}
-      <mesh ref={ringRef} position={[5.5, 0, -1.5]}>
-        <torusGeometry args={[2.8, 0.008, 12, 64]} />
-        <meshBasicMaterial
-          color="#00d9ff"
-          transparent
-          opacity={0.25}
-          blending={THREE.AdditiveBlending}
-          depthWrite={false}
-        />
-      </mesh>
-
       <CameraRig scrollProgress={scrollProgress} />
-      <Hero
-        objectPosRef={stateRef}
-        transitionRef={transitionRef}
-        isMobile={isMobile}
-        quality={quality}
-      />
-      <WorldContent
-        activeSection={activeSection}
-        isMobile={isMobile}
-        quality={quality}
-      />
-
       {/* Particles — render full count, dim unused */}
       <ParticleField count={isMobile ? 250 : quality === 'low' ? 350 : 700} objectPosRef={stateRef} />
-
-      {/* Optional: secondary ring for skills/projects (more visual interest) */}
-      {(activeSection === 'skills' || activeSection === 'projects') && (
-        <SecondaryRing
-          accentColor={SECTION_CONFIGS[activeSection].accent}
-        />
-      )}
     </>
   )
 }

@@ -14,11 +14,32 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 6 — Move content into the 3D world
 - [x] Step 7 — Add particles and custom shaders
 - [x] Step 8 — Add post-processing
+- [x] Step 9 — Add interactive receding glass layer stack
 - [x] Step 9 — Add interactions and optional isolated physics
 - [x] Step 10 — Add the preloader and intro animation
 - [ ] Step 11 — Add optional sound
 - [x] Step 12 — Optimize performance and mobile behavior
 - [x] Step 13 — Prepare SEO and deployment
+- [x] Step 14 — Replace the 3D hero layer stack with an accessible section accordion
+- [x] Step 15 — Add subtle animated gradient-noise texture to accordion panels
+- [x] Step 16 — Add persistent collapsed panel labels and first-visit interaction hint
+- [x] Step 17 — Add a visible first-visit hover instruction to the section accordion
+- [x] Step 18 — Keep a continuous dark smoke layer behind accordion panel colors
+- [x] Step 19 — Move the accordion interaction hint below the panel row
+- [x] Step 20 — Keep all section icons visible at the bottom-right of panels
+- [x] Step 21 — Add a subtle first-panel boundary glow interaction cue
+- [x] Step 22 — Add soft cyan mist rising from the highlighted boundary
+- [x] Step 23 — Unify hero heading, actions, and accordion composition
+- [x] Step 24 — Add a subtle multicolor accent under the hero name
+- [x] Step 25 — Add a subtle shine sweep to the accordion interaction hint
+- [x] Step 26 — Make the hero name underline fluid across screen sizes
+- [x] Step 27 — Refine the hero name accent to a shorter visual stroke
+- [x] Step 28 — Add a functional far-left navigation menu toggle
+- [x] Step 29 — Remove duplicate canvas text overlays from section backgrounds
+- [x] Step 30 — Remove remaining section-specific canvas decorations
+- [x] Step 31 — Add subtle section watermark logos behind content
+- [x] Step 32 — Refresh project card visuals to match the current accent theme
+- [x] Step 33 — Add richer motion to project visual headers
 
 ## Step 0 — Audit and set rules
 

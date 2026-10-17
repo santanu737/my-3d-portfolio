@@ -1,11 +1,13 @@
 import { useScrollReveal } from '../../hooks/useScrollReveal'
 import { experience } from '../../data/portfolio'
+import { SectionWatermark } from './SectionWatermark'
 
 export function Timeline() {
   const [ref, isVisible] = useScrollReveal({ duration: 1.0, y: 50 })
 
   return (
     <section id="experience" className="timeline" aria-label="Experience and education">
+      <SectionWatermark icon="⌖" label="EXPERIENCE" color="#f59e0b" />
       <h2 className="section-title">Experience & Education</h2>
       <div className={`timeline__list ${isVisible ? 'timeline__list--visible' : ''}`} ref={ref} role="list">
         {experience.map((item) => (
