@@ -40,6 +40,14 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 31 — Add subtle section watermark logos behind content
 - [x] Step 32 — Refresh project card visuals to match the current accent theme
 - [x] Step 33 — Add richer motion to project visual headers
+- [x] Step 34 — Add the public LeetCode profile to Contact
+
+## Step 34 — Public coding profile
+
+Completed:
+
+- Added the user-provided LeetCode profile to the Contact section.
+- Kept HackerRank and Kaggle out because no public URLs were provided.
 
 ## Step 0 — Audit and set rules
 

@@ -267,9 +267,9 @@ one prompt.
   section or sub-section component to display them (at least the
   "Featured" ones from your CV, with credential IDs where you want them
   shown publicly).
-- [ ] **Task 3.2 — Add coding-profile links if applicable.** If you have
-  LeetCode/HackerRank/Kaggle profiles you want public, add them as links
-  (Contact section or a new "Find me elsewhere" area).
+- [x] **Task 3.2 — Add coding-profile links if applicable.** Added the
+  user-provided LeetCode profile to the Contact section. HackerRank and Kaggle
+  were not added because no public URLs were provided.
 - [ ] **Task 3.3 — Add a clearer career-goal statement.** One line, likely
   already covered by Task 1.1's `tagline`/`heroSubtitle` — revisit once
   that's live to confirm it reads as a clear goal statement, not just a

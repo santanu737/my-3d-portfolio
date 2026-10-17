@@ -208,6 +208,7 @@ export const contact = {
     github: "https://github.com/santanu737",
     linkedin: "https://linkedin.com/in/santanu-mondal-823401353",
     twitter: "https://x.com/santanu_70",
+    leetcode: "https://leetcode.com/u/santanu_7",
   },
 }
 

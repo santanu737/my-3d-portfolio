@@ -81,6 +81,18 @@ export function Contact() {
               </a>
             </li>
           )}
+          {contact.socials.leetcode && (
+            <li>
+              <a
+                href={contact.socials.leetcode}
+                className="contact__social-link"
+                aria-label="Visit Santanu's LeetCode profile (opens in new tab)"
+                {...extProps(contact.socials.leetcode)}
+              >
+                LeetCode
+              </a>
+            </li>
+          )}
           <li>
             <a
               href={`mailto:${contact.email}`}
