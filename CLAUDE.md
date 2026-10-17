@@ -226,7 +226,7 @@ one prompt.
   duplicate/stale one. Keep one accurate description focused on your
   actual AI/ML/CSE-student positioning, not "Full-Stack Developer & 3D
   Web Artist."
-- [ ] **Task 1.6 — Update SEO keywords to match actual positioning.**
+- [x] **Task 1.6 — Update SEO keywords to match actual positioning.**
   Update `<meta name="keywords">` in index.html to reflect AI/ML/student
   focus (e.g. "AI, Machine Learning, Deep Learning, Python, Data Science,
   Student Portfolio") rather than "Full-Stack Developer, 3D, WebGL."
