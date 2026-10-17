@@ -226,14 +226,14 @@ one prompt.
   duplicate/stale one. Keep one accurate description focused on your
   actual AI/ML/CSE-student positioning, not "Full-Stack Developer & 3D
   Web Artist."
-- [x] **Task 1.6 — Update SEO keywords to match actual positioning.**
+- [ ] **Task 1.6 — Update SEO keywords to match actual positioning.**
   Update `<meta name="keywords">` in index.html to reflect AI/ML/student
   focus (e.g. "AI, Machine Learning, Deep Learning, Python, Data Science,
   Student Portfolio") rather than "Full-Stack Developer, 3D, WebGL."
 
 ### Priority 2 — Improve recruiter usefulness
 
-- [ ] **Task 2.1 — Add a downloadable resume.** Add your resume as a PDF
+- [x] **Task 2.1 — Add a downloadable resume.** Add your resume as a PDF
   in `public/resume.pdf` (or similar), add a "Download Resume" button/link
   in the hero and/or Contact section, pointing to that file. Confirm it
   actually downloads/opens correctly in both dev and a production build.

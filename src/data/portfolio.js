@@ -5,6 +5,8 @@ export const personalInfo = {
   tagline: "Building intelligent systems and learning in public.",
   heroCTA: "View Projects",
   heroSecondary: "Get in Touch",
+  resumeLabel: "Download Resume",
+  resumePath: "/resume.pdf",
   footerNote: "© 2026 Santanu Mondal · AI/ML student building thoughtful digital experiences.",
   location: "Kolkata, West Bengal, India",
   email: "santanu7299@gmail.com",

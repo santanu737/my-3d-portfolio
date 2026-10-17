@@ -13,6 +13,14 @@ export function Hero() {
         <a href="#contact" className="btn btn--secondary">
           {personalInfo.heroSecondary}
         </a>
+        <a
+          href={personalInfo.resumePath}
+          className="btn btn--secondary"
+          download="Santanu-Mondal-Resume.pdf"
+          aria-label={`${personalInfo.resumeLabel} (PDF)`}
+        >
+          {personalInfo.resumeLabel}
+        </a>
       </div>
     </div>
   )
