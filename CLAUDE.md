@@ -210,7 +210,7 @@ one prompt.
   `portfolio.js`. Content should reflect an AI/ML-focused positioning
   (e.g. tagline: "AI & ML Student / Builder", heroCTA: "View Projects",
   heroSecondary: "Get in Touch"). Confirm Hero.jsx renders them correctly.
-- [ ] **Task 1.2 — Fix blank footer note.** Add `footerNote` to
+- [x] **Task 1.2 — Fix blank footer note.** Add `footerNote` to
   `personalInfo` in `portfolio.js` (e.g. a short line + current year).
   Confirm Footer.jsx renders it.
 - [x] **Task 1.3 — Hide the Twitter/X link when no URL exists.** Make

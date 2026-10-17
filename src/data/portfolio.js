@@ -133,6 +133,9 @@ export const contact = {
   subheading: "Open to internships, collaborations, and learning opportunities.",
   availability: "Open to opportunities",
   email: "santanu7299@gmail.com",
+  copyEmail: "Copy email",
+  emailCopied: "Email copied",
+  emailCopyFailed: "Copy failed — select the email address manually",
   socials: {
     github: "https://github.com/santanu737",
     linkedin: "https://linkedin.com/in/santanu-mondal-823401353",

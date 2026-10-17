@@ -1,9 +1,11 @@
+import { useState } from 'react'
 import { useScrollReveal } from '../../hooks/useScrollReveal'
 import { contact } from '../../data/portfolio'
 import { SectionWatermark } from './SectionWatermark'
 
 export function Contact() {
   const [ref] = useScrollReveal({ duration: 1.0, y: 50 })
+  const [copyStatus, setCopyStatus] = useState('idle')
 
   // Helper: determine if URL is external and needs rel="noopener noreferrer"
   const isExternal = (url) => url && (url.startsWith('http://') || url.startsWith('https://'))
@@ -11,6 +13,30 @@ export function Contact() {
     isExternal(url)
       ? { target: '_blank', rel: 'noopener noreferrer' }
       : {}
+
+  const handleCopyEmail = async () => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(contact.email)
+      } else {
+        const textArea = document.createElement('textarea')
+        textArea.value = contact.email
+        textArea.setAttribute('readonly', '')
+        textArea.style.position = 'fixed'
+        textArea.style.opacity = '0'
+        document.body.appendChild(textArea)
+        textArea.select()
+        const copied = document.execCommand('copy')
+        textArea.remove()
+        if (!copied) throw new Error('Clipboard copy was rejected')
+      }
+
+      setCopyStatus('success')
+    } catch (error) {
+      console.error('Unable to copy email address', error)
+      setCopyStatus('error')
+    }
+  }
 
   return (
     <section id="contact" className="contact" aria-label="Contact information">
@@ -63,6 +89,18 @@ export function Contact() {
             >
               Email
             </a>
+            <button
+              type="button"
+              className="contact__copy-email"
+              onClick={handleCopyEmail}
+              aria-label={`${contact.copyEmail}: ${contact.email}`}
+            >
+              {copyStatus === 'success'
+                ? contact.emailCopied
+                : copyStatus === 'error'
+                  ? contact.emailCopyFailed
+                  : contact.copyEmail}
+            </button>
           </li>
         </ul>
       </div>
