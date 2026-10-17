@@ -270,10 +270,9 @@ one prompt.
 - [x] **Task 3.2 — Add coding-profile links if applicable.** Added the
   user-provided LeetCode profile to the Contact section. HackerRank and Kaggle
   were not added because no public URLs were provided.
-- [ ] **Task 3.3 — Add a clearer career-goal statement.** One line, likely
-  already covered by Task 1.1's `tagline`/`heroSubtitle` — revisit once
-  that's live to confirm it reads as a clear goal statement, not just a
-  description.
+- [x] **Task 3.3 — Add a clearer career-goal statement.** Updated the hero
+  tagline to: "Aspiring machine learning engineer focused on practical,
+  real-world solutions."
 - [ ] **Task 3.4 — Profile photo (optional, your call).** Only if you want
   one — add a professional photo to the About section. Skip if you'd
   rather keep it text/abstract-only.

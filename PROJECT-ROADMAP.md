@@ -41,6 +41,7 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 32 — Refresh project card visuals to match the current accent theme
 - [x] Step 33 — Add richer motion to project visual headers
 - [x] Step 34 — Add the public LeetCode profile to Contact
+- [x] Step 35 — Clarify the machine learning career goal
 
 ## Step 34 — Public coding profile
 
@@ -48,6 +49,13 @@ Completed:
 
 - Added the user-provided LeetCode profile to the Contact section.
 - Kept HackerRank and Kaggle out because no public URLs were provided.
+
+## Step 35 — Career goal statement
+
+Completed:
+
+- Updated the hero tagline to clearly state the user's machine learning
+  engineering career direction.
 
 ## Step 0 — Audit and set rules
 

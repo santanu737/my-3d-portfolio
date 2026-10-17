@@ -2,7 +2,7 @@ export const personalInfo = {
   name: "Santanu Mondal",
   role: "CSE Undergrad (AI & ML) · Machine Learning & Deep Learning Explorer",
   heroSubtitle: "CSE Undergraduate · AI & Machine Learning",
-  tagline: "Building intelligent systems and learning in public.",
+  tagline: "Aspiring machine learning engineer focused on practical, real-world solutions.",
   heroCTA: "View Projects",
   heroSecondary: "Get in Touch",
   resumeLabel: "Download Resume",
