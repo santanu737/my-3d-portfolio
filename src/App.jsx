@@ -7,6 +7,7 @@ import { Hero } from './components/ui/Hero'
 import { SectionAccordion } from './components/ui/SectionAccordion'
 import { About } from './components/ui/About'
 import { Skills } from './components/ui/Skills'
+import { Certifications } from './components/ui/Certifications'
 import { Projects } from './components/ui/Projects'
 import { Timeline } from './components/ui/Timeline'
 import { Contact } from './components/ui/Contact'
@@ -76,6 +77,8 @@ function App() {
         <section id="skills" className="skills" aria-label="Skills and expertise">
           <Skills />
         </section>
+
+        <Certifications />
 
         <section id="projects" className="projects" aria-label="Featured projects">
           <Projects />

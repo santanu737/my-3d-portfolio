@@ -1364,6 +1364,92 @@ section > :not(.section-watermark) {
 }
 
 /* ============================================================
+   CERTIFICATIONS
+   ============================================================ */
+.certifications {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.certifications__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.certification-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-height: 190px;
+  padding: 1.25rem;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.certification-card:hover {
+  border-color: rgba(45, 212, 191, 0.5);
+  transform: translateY(-2px);
+}
+
+.certification-card__topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.certification-card__issuer,
+.certification-card__issued,
+.certification-card__credential {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+}
+
+.certification-card__issuer {
+  color: var(--text-accent);
+}
+
+.certification-card__issued {
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.certification-card__title {
+  color: var(--text-h);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.certification-card__detail {
+  color: var(--text);
+  font-size: 0.82rem;
+}
+
+.certification-card__credential {
+  margin-top: auto;
+  color: var(--text-dim);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .certifications__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certification-card__topline {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .certification-card__issued {
+    white-space: normal;
+  }
+}
+
+/* ============================================================
    PROJECTS
    ============================================================ */
 .projects {

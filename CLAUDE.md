@@ -261,7 +261,7 @@ one prompt.
 
 ### Priority 3 — Strengthen professional profile
 
-- [ ] **Task 3.1 — Add certifications section/list.** You have 20+ real
+- [x] **Task 3.1 — Add certifications section/list.** You have 20+ real
   certifications per your CV (Oracle, AWS, IBM, Microsoft, NASSCOM,
   Cisco). Add a new `certifications` array to portfolio.js and a new
   section or sub-section component to display them (at least the

@@ -39,6 +39,66 @@ export const skills = [
   },
 ]
 
+export const certificationsHeading = "Featured Certifications"
+
+export const certifications = [
+  {
+    id: "oracle-agentic-ai",
+    title: "Oracle Certified Foundations Associate - Agentic AI",
+    issuer: "Oracle University",
+    issued: "August 2026",
+    credentialId: "331087760AAI26OFA",
+  },
+  {
+    id: "gen-ai-tools-gold",
+    title: "Gen AI Tools - Gold Category",
+    issuer: "FutureSkills Prime / NASSCOM IT-ITeS SSC",
+    issued: "August 2026",
+    detail: "Assessment score: 93%",
+    credentialId: "FSP/2026/8/10365589",
+  },
+  {
+    id: "aws-ml-ai-foundations",
+    title: "Fundamentals of Machine Learning and Artificial Intelligence",
+    issuer: "AWS Training & Certification",
+    issued: "August 23, 2026",
+  },
+  {
+    id: "reliance-ml-engineer",
+    title: "AI-Machine Learning Engineer Foundation Course",
+    issuer: "Reliance Foundation",
+    issued: "September 2026",
+    credentialId: "RFSA000617264",
+  },
+  {
+    id: "kaggle-ai-ethics",
+    title: "Intro to AI Ethics",
+    issuer: "Kaggle",
+    issued: "September 2026",
+  },
+  {
+    id: "cisco-packet-tracer",
+    title: "Getting Started with Cisco Packet Tracer",
+    issuer: "Cisco Networking Academy",
+    issued: "August 2026",
+    credentialId: "0ced44d6-2837-4e36-acf2-500193038c2d",
+  },
+  {
+    id: "sql-relational-databases",
+    title: "SQL and Relational Databases 101",
+    issuer: "Cognitive Class / IBM Developer Skills Network",
+    issued: "September 2026",
+    credentialId: "e40f45ed9ae5403b91289197116e8713",
+  },
+  {
+    id: "aws-solutions-architect-practice",
+    title: "AWS Certified Solutions Architect - Associate Official Practice Exam",
+    issuer: "Amazon Web Services",
+    issued: "September 2026",
+    detail: "Official practice exam completion certificate",
+  },
+]
+
 export const projects = [
   {
     id: "ai-email-agent",
