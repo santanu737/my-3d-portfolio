@@ -216,7 +216,7 @@ one prompt.
 - [x] **Task 1.3 — Hide the Twitter/X link when no URL exists.** Make
   Contact.jsx conditionally render the X/Twitter list item only when
   `contact.socials.twitter` is non-null. Do not add a fake URL.
-- [ ] **Task 1.4 — Fix empty experience location rendering.** Either add a
+- [x] **Task 1.4 — Fix empty experience location rendering.** Either add a
   `location` field to each `experience` entry in `portfolio.js` (e.g.
   "Remote", "Kolkata, India", "Adamas University") or make Timeline.jsx
   conditionally render the location element only when present. Prefer

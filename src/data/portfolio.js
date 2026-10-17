@@ -91,6 +91,7 @@ export const experience = [
     title: "AI & Machine Learning Intern",
     company: "InAmigos Foundation (via Internshala)",
     period: "Sep 2026 – Present",
+    location: "Remote",
     description: "Selected for the AI & Machine Learning internship through Internshala's selection process. Remote.",
   },
   {
@@ -99,6 +100,7 @@ export const experience = [
     title: "Machine Learning Intern",
     company: "CodSoft Internships",
     period: "Aug 2026 – Sep 2026",
+    location: "Virtual",
     description:
       "Completed a 1-month virtual ML internship: hands-on model development, data preprocessing, and predictive analytics (fraud detection, churn prediction, spam classification) using Python, scikit-learn, and pandas.",
   },
@@ -108,6 +110,7 @@ export const experience = [
     title: "Active Member",
     company: "CY-Coders Club, Adamas University",
     period: "Aug 2024 – Present",
+    location: "Adamas University",
     description: "Applying Python, C, C++, and Data Structures in club activities and coding practice.",
   },
   {
@@ -116,6 +119,7 @@ export const experience = [
     title: "B.Tech in Computer Science & Engineering (AI & ML)",
     company: "Adamas University",
     period: "Jul 2024 – Jul 2028",
+    location: "Adamas University",
     description: "SGPA — Sem 1: 8.45 | Sem 2: 8.25 | Sem 3: 8.43 | Sem 4: 8.77",
   },
   {
@@ -124,6 +128,7 @@ export const experience = [
     title: "Higher Secondary (Science)",
     company: "Bagdah High School",
     period: "Jul 2020 – Jul 2022",
+    location: "Bagdah High School",
     description: "Grade: 90.2%",
   },
 ]
