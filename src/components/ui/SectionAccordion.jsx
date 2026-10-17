@@ -3,8 +3,8 @@ import { navItems } from '../../data/portfolio'
 import { useIsMobile } from '../../hooks/useIsMobile'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
 
-const panelColors = ['#22d3ee', '#a78bfa', '#ec4899', '#f59e0b', '#2dd4bf']
-const panelIcons = ['↗', '◇', '✦', '⌖', '@']
+const panelColors = ['#22d3ee', '#a78bfa', '#2dd4bf', '#ec4899', '#f59e0b', '#2dd4bf']
+const panelIcons = ['↗', '◇', '✧', '✦', '⌖', '@']
 
 export function SectionAccordion() {
   const isMobile = useIsMobile()

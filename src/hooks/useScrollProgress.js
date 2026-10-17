@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { useStore } from '../store/useStore'
 
 // Section order — matches the DOM order
-export const SECTIONS = ['hero', 'about', 'skills', 'projects', 'experience', 'contact']
+export const SECTIONS = ['hero', 'about', 'skills', 'certifications', 'projects', 'experience', 'contact']
 
 /**
  * Tracks which section is currently in view and the overall scroll progress.

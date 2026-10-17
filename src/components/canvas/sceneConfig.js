@@ -61,6 +61,25 @@ export const SECTION_CONFIGS = {
     orbCount: 3,
     opacity: 0.6,
   },
+  certifications: {
+    // Certification cards use a calm teal accent and a subtle background object.
+    objectPos: [6.6, 0, 0],
+    objectScale: 1.05,
+    objectRotation: [0.1, 0.4, 0],
+    accent: '#2dd4bf',
+    base: '#081a1b',
+    cameraPos: [0, 0, 10.5],
+    cameraTarget: [6.6, 0, 0],
+    particles: 600,
+    ringRadius: 2.4,
+    ringPos: [6.6, 0, -1.5],
+    haloSize: 2.8,
+    haloPos: [6.6, 0, -1],
+    fog: 0.022,
+    intensity: 0.28,
+    orbCount: 2,
+    opacity: 0.58,
+  },
   projects: {
     // Project cards take most of width — object barely visible on far right
     objectPos: [6.8, -0.3, 0],
@@ -119,4 +138,3 @@ export const SECTION_CONFIGS = {
     opacity: 0.75,
   },
 }
-

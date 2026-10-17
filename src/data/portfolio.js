@@ -19,6 +19,7 @@ export const personalInfo = {
 export const navItems = [
   { label: "About", href: "#about", description: "Who I am and what I'm building" },
   { label: "Skills", href: "#skills", description: "Languages, tools, and technologies I work with" },
+  { label: "Certifications", href: "#certifications", description: "Credentials and focused learning milestones" },
   { label: "Projects", href: "#projects", description: "Things I've built and shipped" },
   { label: "Experience", href: "#experience", description: "Where I've worked and studied" },
   { label: "Contact", href: "#contact", description: "Let's get in touch" },
@@ -214,6 +215,7 @@ export const sceneContent = {
   sectionLabels: [
     { id: "about", label: "ABOUT", color: "#00d9ff" },
     { id: "skills", label: "SKILLS", color: "#8338ec" },
+    { id: "certifications", label: "CERTIFICATIONS", color: "#2dd4bf" },
     { id: "projects", label: "PROJECTS", color: "#ff006e" },
     { id: "experience", label: "EXPERIENCE", color: "#00d9ff" },
     { id: "contact", label: "CONTACT", color: "#00d9ff" },

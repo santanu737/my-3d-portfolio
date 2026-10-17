@@ -2,7 +2,7 @@ import { useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import { SECTION_CONFIGS } from './sceneConfig'
 
-const SECTION_ORDER = ['hero', 'about', 'skills', 'projects', 'experience', 'contact']
+const SECTION_ORDER = ['hero', 'about', 'skills', 'certifications', 'projects', 'experience', 'contact']
 const WAYPOINTS = SECTION_ORDER.map((section) => new THREE.Vector3(...SECTION_CONFIGS[section].cameraPos))
 const TARGETS = SECTION_ORDER.map((section) => new THREE.Vector3(...SECTION_CONFIGS[section].cameraTarget))
 const CAMERA_CURVE = new THREE.CatmullRomCurve3(WAYPOINTS, false, 'centripetal')

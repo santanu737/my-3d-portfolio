@@ -11,7 +11,7 @@ import { ParticleField } from './ParticleField'
 import { BackgroundShader } from './BackgroundShader'
 
 const lerp = (a, b, t) => a + (b - a) * t
-const SECTION_ORDER = ['hero', 'about', 'skills', 'projects', 'experience', 'contact']
+const SECTION_ORDER = ['hero', 'about', 'skills', 'certifications', 'projects', 'experience', 'contact']
 
 function SceneLighting() {
   const { keyIntensity, rimIntensity } = useControls('Scene Lighting', {
