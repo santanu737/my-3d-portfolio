@@ -107,18 +107,40 @@ export const projects = [
     id: "ai-email-agent",
     title: "AI Agent for Email Reply Automation",
     description:
-      "Built an AI-powered email automation system using Relay to classify incoming emails and generate context-aware reply drafts with a human-in-the-loop review step. Implemented automated classification, AI-generated replies via LLMs, and email summarization.",
+      "Built an AI-powered email automation system using Relay to classify incoming emails, summarize the message context, and generate a context-aware reply draft. The workflow sends the draft for human review before it is used, helping keep the sender in control of the final response. The demonstrated flow connects an incoming Gmail message to Relay, shows the review-required step, and produces a polished reply that can be returned to the email thread.",
+    highlights: [
+      "Classifies incoming Gmail messages with an AI-powered workflow.",
+      "Summarizes message context before drafting a response.",
+      "Generates context-aware reply drafts with LLMs.",
+      "Includes a human review step before the reply is used.",
+    ],
     tags: ["Relay", "LLMs", "NLP", "Gmail API"],
     year: "2026",
     featured: true,
     link: null,
     github: null,
+    screenshots: [
+      {
+        src: "/images/projects/email-reply-review.png",
+        alt: "Relay review screen showing an AI-generated email reply draft",
+      },
+      {
+        src: "/images/projects/email-reply-gmail.png",
+        alt: "Gmail thread showing the generated email reply",
+      },
+    ],
   },
   {
     id: "birthday-wish-maker",
     title: "Birthday Wish Maker — Create & Share Wishes Online",
     description:
-      "Developed and deployed a web app for creating and sharing customized birthday wishes/posters with instant shareable links. Responsive design, live in production on Netlify.",
+      "Developed and deployed a web app for creating and sharing customized birthday wishes/posters with instant shareable links. The experience makes it simple to personalize a wish and share it online. Responsive design, live in production on Netlify.",
+    highlights: [
+      "Creates customized birthday wishes and posters.",
+      "Generates instant shareable links for completed wishes.",
+      "Built with responsive HTML and CSS for different screen sizes.",
+      "Deployed and available on Netlify.",
+    ],
     tags: ["HTML5", "CSS3", "Netlify"],
     year: "2026",
     featured: true,
@@ -129,7 +151,13 @@ export const projects = [
     id: "house-price-prediction",
     title: "House Price Prediction Model",
     description:
-      "Built a regression-based machine learning model to predict house prices from property and location features. Handled data cleaning, feature engineering, and preprocessing before training and evaluating with scikit-learn.",
+      "Built a regression-based machine learning model to predict house prices from property and location features. The project follows a structured pipeline from preparing the data to producing model-based price predictions. Handled data cleaning, feature engineering, and preprocessing before training and evaluating with scikit-learn.",
+    highlights: [
+      "Uses regression to predict house prices.",
+      "Works with property and location features.",
+      "Includes data cleaning and feature engineering.",
+      "Uses preprocessing and model evaluation with scikit-learn.",
+    ],
     tags: ["Python", "scikit-learn", "Regression", "Data Preprocessing"],
     year: "2026",
     featured: false,
@@ -141,6 +169,12 @@ export const projects = [
     title: "University Campus Electricity Consumption Forecasting",
     description:
       "Developed a regression-based forecasting model to predict future electricity consumption trends for a university campus. Applied data preprocessing and feature analysis on time-series consumption data.",
+    highlights: [
+      "Forecasts future electricity consumption trends.",
+      "Focused on university campus consumption data.",
+      "Applies preprocessing to time-series data.",
+      "Uses feature analysis to support the forecasting workflow.",
+    ],
     tags: ["Python", "scikit-learn", "Regression", "Time-Series Data"],
     year: "2026",
     featured: false,
