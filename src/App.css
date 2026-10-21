@@ -1517,6 +1517,70 @@ section > :not(.section-watermark) {
   flex-shrink: 0;
 }
 
+.project-card__demos {
+  padding: 0.85rem 1rem 1rem;
+  border-top: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-alt) 82%, #000);
+}
+
+.project-card__demos-label {
+  margin-bottom: 0.6rem;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-card__screenshots {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--project-accent) transparent;
+}
+
+.project-card__screenshot-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 calc(50% - 0.25rem);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--project-accent) 35%, transparent);
+  border-radius: 0.35rem;
+  background: #080b14;
+}
+
+.project-card__screenshot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  object-position: top center;
+  background: #fff;
+  transition: filter 0.35s ease;
+}
+
+.project-card__screenshot-link:hover {
+  border-color: color-mix(in srgb, var(--project-accent-secondary) 70%, transparent);
+}
+
+.project-card__screenshot-link:hover .project-card__screenshot {
+  filter: brightness(1.08);
+}
+
+.project-card__screenshot-link span {
+  display: block;
+  padding: 0.4rem;
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-accent);
+  text-align: center;
+  background: #080b14;
+}
+
 .project-card__gradient {
   position: absolute;
   inset: 0;
@@ -1658,6 +1722,10 @@ section > :not(.section-watermark) {
     animation: none;
   }
 
+  .project-card__screenshot {
+    transition: none;
+  }
+
   .project-card__orb,
   .project-card__scanline {
     animation: none;
@@ -1712,10 +1780,58 @@ section > :not(.section-watermark) {
   color: var(--text);
   flex: 1;
   max-width: 100%;
+}
+
+.project-card--birthday-wish-maker .project-card__desc,
+.project-card--house-price-prediction .project-card__desc {
+  flex: 0 1 auto;
+}
+
+.project-card--ai-email-agent .project-card__desc:not(.project-card__desc--expanded) {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+.project-card__desc--expanded {
+  display: block;
+  max-height: none;
+  overflow: visible;
+}
+
+.project-card__read-more {
+  align-self: flex-start;
+  margin-top: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-accent);
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  cursor: pointer;
+}
+
+.project-card__read-more:hover,
+.project-card__read-more:focus-visible {
+  color: var(--text-h);
+  text-decoration: underline;
+}
+
+.project-card__highlights {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+  list-style: disc;
+  color: var(--text);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.project-card__highlights li::marker {
+  color: #fff;
+  font-size: 0.8em;
 }
 
 .project-card__year {
