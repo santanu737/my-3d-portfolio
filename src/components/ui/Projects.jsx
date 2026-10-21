@@ -1,6 +1,7 @@
 import { useScrollReveal } from '../../hooks/useScrollReveal'
 import { projects } from '../../data/portfolio'
 import { SectionWatermark } from './SectionWatermark'
+import { useState } from 'react'
 
 const projectAccents = [
   ['#22d3ee', '#a78bfa'],
@@ -11,6 +12,7 @@ const projectAccents = [
 
 export function Projects() {
   const [ref, isVisible] = useScrollReveal({ duration: 1.0, y: 50 })
+  const [expandedProjectId, setExpandedProjectId] = useState(null)
 
   // Helper: check if a link is external (so we add rel="noopener noreferrer")
   const isExternal = (url) => url && (url.startsWith('http://') || url.startsWith('https://'))
@@ -30,18 +32,18 @@ export function Projects() {
         {projects.map((project, index) => (
           <article
             key={project.id}
-            className={`project-card ${project.featured ? 'project-card--featured' : ''}`}
+            className={`project-card project-card--${project.id} ${project.featured ? 'project-card--featured' : ''}`}
             style={{
               '--project-accent': projectAccents[index][0],
               '--project-accent-secondary': projectAccents[index][1],
             }}
           >
-            <div className="project-card__visual" aria-hidden="true">
-              <div className="project-card__gradient" />
-            <span className="project-card__orb project-card__orb--primary" />
-            <span className="project-card__orb project-card__orb--secondary" />
-            <span className="project-card__scanline" />
-          </div>
+            <div className="project-card__visual">
+              <div className="project-card__gradient" aria-hidden="true" />
+              <span className="project-card__orb project-card__orb--primary" aria-hidden="true" />
+              <span className="project-card__orb project-card__orb--secondary" aria-hidden="true" />
+              <span className="project-card__scanline" aria-hidden="true" />
+            </div>
             <div className="project-card__body">
               <div className="project-card__header">
                 <h3>{project.title}</h3>
@@ -49,7 +51,35 @@ export function Projects() {
                   <span className="project-card__badge">Featured</span>
                 )}
               </div>
-              <p className="project-card__desc">{project.description}</p>
+              <p className={`project-card__desc ${expandedProjectId === project.id ? 'project-card__desc--expanded' : ''}`}>
+                {project.description}
+              </p>
+              {expandedProjectId === project.id ? (
+                <>
+                <ul className="project-card__highlights" role="list">
+                  {project.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+                  <button
+                    type="button"
+                    className="project-card__read-more"
+                    aria-expanded="true"
+                    onClick={() => setExpandedProjectId(null)}
+                  >
+                    Show less
+                  </button>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  className="project-card__read-more"
+                  aria-expanded="false"
+                  onClick={() => setExpandedProjectId(project.id)}
+                >
+                  Read more
+                </button>
+              )}
               <p className="project-card__year">{project.year}</p>
               <ul className="project-card__tags" role="list">
                 {project.tags.map((tag) => (
@@ -79,6 +109,29 @@ export function Projects() {
                 )}
               </div>
             </div>
+            {project.screenshots && (
+              <div className="project-card__demos">
+                <p className="project-card__demos-label">Demo screenshots</p>
+                <div className="project-card__screenshots">
+                  {project.screenshots.map((screenshot) => (
+                    <a
+                      key={screenshot.src}
+                      href={screenshot.src}
+                      className="project-card__screenshot-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img
+                        src={screenshot.src}
+                        alt={screenshot.alt}
+                        className="project-card__screenshot"
+                      />
+                      <span>Open full image</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </article>
         ))}
       </div>
