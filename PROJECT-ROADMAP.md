@@ -43,6 +43,20 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 34 — Add the public LeetCode profile to Contact
 - [x] Step 35 — Clarify the machine learning career goal
 - [x] Step 36 — Add the professional profile photo
+- [x] Step 37 — Add email automation project screenshots
+- [x] Step 38 — Move project screenshots below the card visual
+- [x] Step 39 — Expand complete project descriptions
+- [x] Step 40 — Match screenshot boxes to square images
+- [x] Step 41 — Restore full-image captions below screenshots
+- [x] Step 42 — Add project highlight points
+- [x] Step 43 — Reveal highlights with Read more
+- [x] Step 44 — Place Show less after project highlights
+- [x] Step 45 — Add visible white highlight bullets
+- [x] Step 46 — Add context sentences to project descriptions
+- [x] Step 47 — Move selected Read more controls upward
+- [x] Step 48 — Show complete descriptions before project points
+- [x] Step 49 — Keep descriptions visible and points collapsible
+- [x] Step 50 — Compact only the AI email project description
 
 ## Step 34 — Public coding profile
 
@@ -65,6 +79,121 @@ Completed:
 - Added the user-provided `public/profile.png` to the About section.
 - Added responsive layout, accessible alt text, and a subtle portfolio-styled
   frame around the image.
+
+## Step 37 — Email automation project screenshots
+
+Completed:
+
+- Added the provided Relay review and Gmail result screenshots to the email
+  automation project card.
+- Kept the CSS-generated visual fallback for projects without screenshots.
+
+## Step 38 — Move project screenshots below the card visual
+
+Completed:
+
+- Preserved the existing project-card visual header.
+- Moved the email automation screenshots below the project details.
+- Added full-image links so recruiters can open each screenshot clearly.
+
+## Step 39 — Expand complete project descriptions
+
+Completed:
+
+- Added an accessible per-project Read more/Show less control.
+- Preserved the compact card layout while allowing recruiters to read the
+  complete project descriptions.
+- Expanded the email automation description with workflow details verified by
+  the provided Relay and Gmail screenshots.
+- Numerical Task 2.4 metrics remain pending because no verified figures were
+  provided.
+
+## Step 40 — Match screenshot boxes to square images
+
+Completed:
+
+- Changed each project screenshot tile to a square aspect ratio matching the
+  provided demo images.
+- Kept the screenshots clickable and full-width within their square tiles.
+
+## Step 41 — Restore full-image captions below screenshots
+
+Completed:
+
+- Kept the screenshot itself square while placing the full-image action text
+  below it.
+- Restored the visible "Open full image" caption for recruiter usability.
+
+## Step 42 — Add project highlight points
+
+Completed:
+
+- Added point-wise project highlights for all four projects.
+- Expanded the Birthday Wish Maker card with its creation, sharing,
+  responsive-design, and Netlify deployment details.
+- Kept all highlights limited to facts already documented in the portfolio.
+
+## Step 43 — Reveal highlights with Read more
+
+Completed:
+
+- Positioned Read more immediately after the project description.
+- Kept point-wise details collapsed by default.
+- Clicking Read more now reveals the complete description and highlights;
+  Show less collapses the extra details.
+
+## Step 44 — Place Show less after project highlights
+
+Completed:
+
+- Kept Read more after the collapsed description.
+- Moved Show less below the revealed point-wise project details.
+
+## Step 45 — Add visible white highlight bullets
+
+Completed:
+
+- Added visible white circular bullets before every project highlight point.
+
+## Step 46 — Add context sentences to project descriptions
+
+Completed:
+
+- Added one additional context sentence before the highlights for Birthday Wish
+  Maker and House Price Prediction.
+- Kept the wording limited to the project behavior already documented.
+
+## Step 47 — Move selected Read more controls upward
+
+Completed:
+
+- Moved the Birthday Wish Maker and House Price Prediction Read more controls
+  closer to their descriptions after adding the extra context sentence.
+
+## Step 48 — Show complete descriptions before project points
+
+Completed:
+
+- Disabled the collapsed three-line clamp when a project is expanded.
+- Ensured the complete description appears before the bullet points and Show
+  less control.
+
+## Step 49 — Keep descriptions visible and points collapsible
+
+Completed:
+
+- Removed description truncation from the normal card state.
+- Kept project highlight bullets hidden until Read more is clicked.
+- Preserved the expanded order: complete description, bullet points, then
+  Show less.
+
+## Step 50 — Compact only the AI email project description
+
+Completed:
+
+- Kept the other project descriptions fully visible by default.
+- Limited only the AI Email Automation description to three lines initially.
+- Read more reveals the remaining description text and its bullet points.
 
 ## Step 0 — Audit and set rules
 
