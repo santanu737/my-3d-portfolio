@@ -1,8 +1,18 @@
 <div align="center">
 
-<img src="docs/portfolio-banner.svg" alt="Santanu Mondal — AI and machine learning portfolio" width="100%" />
-
-### AI & Machine Learning Student · Aspiring ML Engineer
+<table>
+  <tr>
+    <td align="center" width="30%">
+      <img src="public/profile.png" alt="Santanu Mondal" width="220" />
+    </td>
+    <td align="left" width="70%">
+      <h1>Santanu Mondal</h1>
+      <h3>AI &amp; Machine Learning Student · Aspiring ML Engineer</h3>
+      <p>Building practical, real-world solutions through machine learning and software.</p>
+      <p><a href="https://santanu-mondal-portfolio.netlify.app/">Explore my portfolio</a></p>
+    </td>
+  </tr>
+</table>
 
 An interactive, scroll-driven portfolio bringing together practical projects,
 learning milestones, and a custom Three.js scene.
@@ -171,8 +181,6 @@ flowchart TD
 │   ├── images/projects/      # Project screenshots
 │   ├── profile.png
 │   └── resume.pdf
-├── docs/
-│   └── portfolio-banner.svg # README banner
 └── src/
     ├── components/
     │   ├── canvas/           # Three.js and React Three Fiber components

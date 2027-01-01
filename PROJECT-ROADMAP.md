@@ -72,6 +72,16 @@ Completed:
 - Kept license terms unspecified as requested.
 - Used the verified Netlify deployment URL.
 
+## README image sourcing
+
+Completed:
+
+- Replaced the original vector banner with the user's own profile photo from
+  `public/profile.png`.
+- Kept the project gallery images sourced from this repository's
+  `public/images/projects/` folder; no images were copied from the reference
+  repository.
+
 ## Repository showcase and GitHub setup
 
 Completed:
