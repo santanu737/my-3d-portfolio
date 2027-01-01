@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" fill="none">
+  <defs>
+    <linearGradient id="background" x1="48" y1="24" x2="1210" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11151D"/>
+      <stop offset=".58" stop-color="#090B10"/>
+      <stop offset="1" stop-color="#12101B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="94" y1="310" x2="647" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".53" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 244 -274 0 1025 210)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity=".18"/>
+      <stop offset=".55" stop-color="#8B5CF6" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#090B10" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B8C2D2" stroke-opacity=".075"/>
+    </pattern>
+    <filter id="blur" x="728" y="-60" width="660" height="660" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="440" rx="28" fill="url(#background)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#glow)"/>
+  <circle cx="1046" cy="214" r="172" fill="#22D3EE" fill-opacity=".08" filter="url(#blur)"/>
+
+  <rect x="76" y="70" width="50" height="50" rx="15" fill="#101820" stroke="#22D3EE" stroke-opacity=".55"/>
+  <text x="101" y="102" fill="#EAFBFF" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1" text-anchor="middle">SM</text>
+
+  <text x="76" y="169" fill="#AAB6C8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">AI  /  MACHINE LEARNING  /  SOFTWARE</text>
+  <text x="72" y="240" fill="#F5F7FA" font-family="Segoe UI, Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-1.8">SANTANU MONDAL</text>
+  <text x="76" y="285" fill="#D7DFEA" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="500">Aspiring machine learning engineer</text>
+  <text x="76" y="322" fill="#AAB6C8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Focused on practical, real-world solutions.</text>
+
+  <rect x="76" y="358" width="555" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="76" y="393" fill="#8F9BAD" font-family="Consolas, monospace" font-size="12" letter-spacing="2">BUILD  ·  EXPERIMENT  ·  LEARN</text>
+
+  <g stroke="#9AEFFF" stroke-opacity=".62" stroke-width="1.1">
+    <path d="M925 109 1053 86 1169 154 1190 271 1084 345 949 319 883 217 925 109Z"/>
+    <path d="m925 109 159 236M1053 86 949 319m220-165-286 63m307 54-265-162m-66 102 239 54"/>
+    <path d="m925 109 244 45M1053 86l31 259M1190 271l-241 48"/>
+    <path d="m883 217 207-31 100 85-106 74-201-128 170-131 137 117-257 43"/>
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="925" cy="109" r="4"/>
+    <circle cx="1053" cy="86" r="4"/>
+    <circle cx="1169" cy="154" r="4"/>
+    <circle cx="1190" cy="271" r="4"/>
+    <circle cx="1084" cy="345" r="4"/>
+    <circle cx="949" cy="319" r="4"/>
+    <circle cx="883" cy="217" r="4"/>
+  </g>
+  <ellipse cx="1038" cy="218" rx="183" ry="49" transform="rotate(-28 1038 218)" stroke="#8B5CF6" stroke-opacity=".52"/>
+  <ellipse cx="1038" cy="218" rx="183" ry="49" transform="rotate(52 1038 218)" stroke="#EC4899" stroke-opacity=".34"/>
+
+  <rect x=".5" y=".5" width="1279" height="439" rx="27.5" stroke="#FFFFFF" stroke-opacity=".1"/>
+</svg>

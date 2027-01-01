@@ -5,6 +5,7 @@ a time, verify it, then update its checkbox and notes before moving on.
 
 ## Status
 
+- [x] Expand README with a full portfolio and repository showcase
 - [x] Repository showcase and GitHub contribution/security setup
 - [x] Task 2.2 — Add verified GitHub links for projects
 - [x] Step 0 — Audit and set rules
@@ -59,6 +60,17 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 48 — Show complete descriptions before project points
 - [x] Step 49 — Keep descriptions visible and points collapsible
 - [x] Step 50 — Compact only the AI email project description
+
+## Expanded README showcase
+
+Completed:
+
+- Rebuilt the README with a custom SVG banner, live portfolio link, contents,
+  project details and screenshots, technology stack, architecture diagram,
+  setup, customization, performance/accessibility, deployment, and security
+  sections.
+- Kept license terms unspecified as requested.
+- Used the verified Netlify deployment URL.
 
 ## Repository showcase and GitHub setup
 
