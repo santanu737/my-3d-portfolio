@@ -5,6 +5,7 @@ a time, verify it, then update its checkbox and notes before moving on.
 
 ## Status
 
+- [x] Repository showcase and GitHub contribution/security setup
 - [x] Task 2.2 — Add verified GitHub links for projects
 - [x] Step 0 — Audit and set rules
 - [x] Step 1 — Install extra packages and create the Zustand store
@@ -58,6 +59,17 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 48 — Show complete descriptions before project points
 - [x] Step 49 — Keep descriptions visible and points collapsible
 - [x] Step 50 — Compact only the AI email project description
+
+## Repository showcase and GitHub setup
+
+Completed:
+
+- Replaced the default Vite README with project-specific setup, feature,
+  architecture, and project information.
+- Added a security reporting policy and contributor guidance.
+- Added GitHub Actions CI for lint/build, issue forms, a pull request template,
+  and monthly Dependabot updates for npm and GitHub Actions.
+- Did not add a license because no license choice was provided.
 
 ## Task 2.2 — Verified GitHub project links
 
