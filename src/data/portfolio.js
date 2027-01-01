@@ -179,7 +179,7 @@ export const projects = [
     year: "2026",
     featured: false,
     link: null,
-    github: null,
+    github: "https://github.com/santanu737/smart-energy-analytics",
   },
 ]
 

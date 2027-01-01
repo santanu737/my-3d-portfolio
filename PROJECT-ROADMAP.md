@@ -5,6 +5,7 @@ a time, verify it, then update its checkbox and notes before moving on.
 
 ## Status
 
+- [x] Task 2.2 — Add verified GitHub links for projects
 - [x] Step 0 — Audit and set rules
 - [x] Step 1 — Install extra packages and create the Zustand store
 - [x] Step 2 — Add one persistent full-screen Canvas and Lenis scrolling
@@ -57,6 +58,15 @@ a time, verify it, then update its checkbox and notes before moving on.
 - [x] Step 48 — Show complete descriptions before project points
 - [x] Step 49 — Keep descriptions visible and points collapsible
 - [x] Step 50 — Compact only the AI email project description
+
+## Task 2.2 — Verified GitHub project links
+
+Completed:
+
+- Added the public `smart-energy-analytics` GitHub repository to the
+  University Campus Electricity Consumption Forecasting project.
+- Kept the AI Email Agent and House Price Prediction GitHub fields as `null`
+  until verified public repository URLs are provided.
 
 ## Step 34 — Public coding profile
 
